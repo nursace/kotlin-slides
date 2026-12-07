@@ -1,4 +1,4 @@
-# Laboratory Work №6
+# Laboratory Work 6
 
 ## Objective
 
@@ -42,8 +42,6 @@ An application for tracking daily habits, such as drinking water, exercising, or
 - display an empty state when there are no habits;
 - provide a button to reset daily completion marks.
 
----
-
 ### 2. Task Planner
 
 A small To-Do List application for personal or study-related tasks.
@@ -57,8 +55,6 @@ A small To-Do List application for personal or study-related tasks.
 - visually distinguish tasks by priority;
 - show the number of active tasks;
 - display an empty state for a list or selected filter.
-
----
 
 ### 3. Unit Converter
 
@@ -80,8 +76,6 @@ An application for converting measurement units.
 - kilometers ↔ miles;
 - kilograms ↔ pounds.
 
----
-
 ### 4. Quiz Application
 
 An application with questions and multiple answer options.
@@ -98,8 +92,6 @@ An application with questions and multiple answer options.
 
 Questions may be stored in a local Kotlin list.
 
----
-
 ### 5. Personal Expense Tracker
 
 An application for tracking personal expenses.
@@ -114,8 +106,6 @@ An application for tracking personal expenses.
 - filter expenses by category;
 - handle empty and invalid amount input.
 
----
-
 ### 6. Password Generator
 
 An application that generates passwords based on selected settings.
@@ -129,8 +119,6 @@ An application that generates passwords based on selected settings.
 - validate that at least one character type is selected;
 - show a basic password-strength indicator;
 - provide a button to clear or generate a new password.
-
----
 
 ### 7. Pomodoro Study Timer
 
@@ -147,6 +135,62 @@ An application for organizing study sessions and breaks.
 
 A coroutine in the `ViewModel` may be used to decrease the timer value.
 
+## Submission Requirements
+
+The assignment must be submitted online.
+
+Students must submit:
+
+1. The complete Android Studio project as a `.zip` archive, or a link to a GitHub repository.
+2. A report in **Microsoft Word (`.docx`)** or **Google Docs** format.
+3. If using Google Docs, the sharing settings must allow the instructor to view the document.
+4. The report must contain screenshots demonstrating that the application works.
+
+## Report Structure
+
+The report should include the following sections:
+
+1. **Title Page**
+    - course title;
+    - laboratory work title;
+    - student’s full name;
+    - group;
+    - instructor’s name;
+    - submission date.
+
+2. **Application Description**
+    - selected assignment topic;
+    - short description of the application;
+    - main purpose of the application.
+
+3. **Implemented Features**
+    - list the implemented functions;
+    - indicate any optional or additional features.
+
+4. **Technology and Architecture**
+    - Kotlin and Jetpack Compose;
+    - `ViewModel`;
+    - `StateFlow`;
+    - events or Command pattern;
+    - Material Theme;
+    - other relevant technologies, if used.
+
+5. **Application Structure**
+    - briefly describe the main screens;
+    - describe the main composable components;
+    - explain where and how application state is stored.
+
+6. **Screenshots**
+    - include at least **4 screenshots** of the working application;
+    - screenshots should demonstrate the main features;
+    - include screenshots of special states where applicable: empty list, validation error, result screen, filter, completed task, etc.;
+    - add short captions below each screenshot.
+
+7. **Conclusion**
+    - briefly describe what was implemented;
+    - mention the main skills practiced during the work;
+    - describe any difficulties encountered and how they were solved.
+
 ## Assessment Criteria
 
 | Criterion | Points |
@@ -160,13 +204,3 @@ A coroutine in the `ViewModel` may be used to decrease the timer value.
 | Special states are handled: empty list, input error, final screen, etc. | 1 |
 | The application is split into composable components and includes at least one `@Preview` | 1 |
 | **Total** | **15** |
-
-## Optional Extensions
-
-Students may additionally implement:
-
-- dark theme;
-- animations;
-- extended statistics;
-- data persistence between app launches;
-- additional filters or settings.
